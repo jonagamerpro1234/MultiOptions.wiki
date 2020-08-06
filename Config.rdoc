@@ -1,0 +1,78 @@
+=  Default Config
+
+Config:
+  Lang: en-US
+  Update:
+    Enabled: true
+    Notify:
+      Enabled: true
+    Lang: en 
+  SoftDepends:
+    PlaceHolderAPI: false
+  Debug:
+    Enabled: false  
+    Lang: en 
+Join:
+  Enabled: true
+  Text: '&b[&a+&b] <name>' 
+  Type: Default 
+  HoverEvent:
+    Text: ''
+    Mode: TEXT 
+    Color: AQUA .
+  ClickEvent:
+    Action: '/give <name> minecraft:diamond 1'
+    Mode: URL 
+Quit:
+  Enabled: true
+  Text: '&b[&c-&b] <name>' 
+  Type: Default 
+  HoverEvent:
+    Text: ''
+    Mode: TEXT 
+    Color: AQUA 
+  ClickEvent:
+    Action: ''
+    Mode: URL 
+
+Welcome:
+  Enabled: true
+  Max-Line: 7 
+  Text:
+    - '&b&m=========================================&r'
+    - '<0>'
+    - '&e> &7Welcome To The Server &b<name>'
+    - '<0>'
+    - '&e> &cShop: shop-example.com'
+    - '&e> &7Use &b/skin to put on a skin'
+    - '<0>'
+    - '&b&m=========================================&r'
+Title:
+  Enabled: true
+  Text:
+    Title: '&a&lWelcome to the server'
+    SubTitle: '&b<name>'
+  Settings:
+    Time:
+      FadeIn: 20 
+      Stay: 40 
+      FadeOut: 20
+ActionBar:
+  Enabled: true
+  Text: 'Welcome to the server <name>'
+
+Sounds:
+  Enabled: true
+  Settings:
+    Send-All-Sounds: true
+  Join:
+    Enabled: true
+    Sound: NOTE_PLING;10;1
+    Enabled-Permission: false
+    Custom-Permission: 'MultiOptions.join'
+  Quit:
+    Enabled: true
+    Sound: NOTE_PLING;10;1
+    Enabled-Permission: false
+    Custom-Permission: 'MultiOptions.quit'
+
