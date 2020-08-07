@@ -1,5 +1,13 @@
-== *Lang*
-This option depends on the local folder where the different translations are, but you can add your own translation following this format | en-US.yml | the initials of the names can only be for example en = English | US = UNITED STATE | that would be the correct way for the plugin to detect that there is another language but forget to put .yml at the end.
+== * Lang [English] *
+This option depends on the local folder where the different translations are, but you can add your own translation following this format | en-US.yml | the initials of the names can only be for example en = English | US = UNITED STATE | That would be the correct way for the plugin to detect that there is another language, but don't forget to put | .yml | in the end.
 
-the previous part was how to create your own translation now let's go to the config.yml inside this file you will find several | Lang | the one we want is | Lang: en-US | once found you can change them by the name of your translation but without .yml after that you have to reload the plugin and we would have our own translation
+the previous part was like creating your own translation now let's go to the config.yml inside this file you will find several | Lang | the one we want is | Lang: en-US | once found you can change them by the name of your translation but without .yml after that you have to reload the plugin and we would have our translation ready to work
 
+* Lang: en-US
+
+== *Lang [Español]*
+esta opción depende la carpeta local donde se encuentran las distintas traducciones pero tu puedes añadir tu propia traducción siguiendo este formato | en-US.yml | solo pueden estar las iniciales de los nombres por ejemplo en = English | US = UNITED STATE | esa seria la forma correcta para que el plugin detecte que hay otro idioma pero no se te olvide poner |.yml| al final.
+
+la parte anterior era como crear tu propia traducción ahora pasemos a la config.yml dentro de este archivo encontraras varios |Lang| el que queremos nosotros es |Lang: en-US| una vez encontrado puedes cambiarlos por el nombre de tu traducción pero sin .yml después de eso tienes que recargar el plugin y ya tendríamos nuestra traducción lista para funcionar
+
+* Lang: en-US
