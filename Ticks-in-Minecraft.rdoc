@@ -1,0 +1,39 @@
+== Tick [English]
+The ticks are the unit of measurement of time in minecraft, but they are not the same as the seconds, here below I leave you some examples,
+This list that is at the end will help you to have a reference how many ticks you have to calculate according to what you need
+
+* 20 Ticks = 1 Second
+
+
+== Tick [Español]
+Los tick son la unidad de medición del tiempo en minecraft ,pero no son igual que los segundos así que aquí abajo te dejo unos ejemplos 
+Esta lista que esta en el final te ayudará a tener una referencia cuantos tick tienes que calcular sengun lo que nececites
+
+* 20 Ticks = 1 Segundo
+
+== Tick List
+
+     1s = 1 second   
+     1min =  1 minute
+     1hrs = 1 hour   
+                     
+    20 = 1s          
+    100 = 5s         
+    200 = 10s        
+    600 = 30s        
+    1200 = 1min      
+    2400 = 2min      
+    3600 = 3min      
+    4800 = 4min       
+    6000 = 5min       
+    7200 = 6min       
+    8400 = 7min       
+    9600 = 8min       
+    10800 = 9 min     
+    12000 = 10min     
+    18000 = 15min     
+    24000 = 20min     
+    30000 = 25min     
+    36000 = 30min     
+    42000 = 35min     
+    72000 = 1hrs  
