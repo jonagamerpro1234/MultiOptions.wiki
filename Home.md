@@ -9,7 +9,6 @@ Bienvenido a wiki de MultiOptions aqui podras encontrar informacion del plugin q
 
 
 ### Report Bug and Error
-* Discord: !coming soon!
-* [Bug/Error](https://github.com/jonagamerpro1234/MultiOptions/issues)
+
 
 
