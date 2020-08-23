@@ -1,3 +1,8 @@
+[MultiOptions]: https://i.imgur.com/wrRHbi1.png
+[spigot]: https://www.spigotmc.org/resources/53655/
+
+[![MultiOptions]][spigot]
+
 * **[Home](https://github.com/jonagamerpro1234/MultiOptions/wiki)**
 * **[Vars](https://github.com/jonagamerpro1234/MultiOptions/wiki/Vars)**
 * **Tutorial**
