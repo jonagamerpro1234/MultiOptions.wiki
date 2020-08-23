@@ -1,0 +1,19 @@
+* "PlaceHolderAPI":https://github.com/PlaceholderAPI/PlaceholderAPI/wiki
+
+*MultiOptions*
+all multi options variables use *<>*
+
+<pre><code> 
+ <name> |  player name without prefix or color
+ <displaname> | player name with prefix and color
+ <ip> | shows the player's ip but this is better for server admins
+ <world> show the name of the world
+ <online> | shows how many players are connected
+ <online_max> |shows the maximum number of players that can be connected to the server
+ <version> | shows the version of the server this works for the dev or owner
+ <server_name> | shows the name of the server that is defined in the server.properties
+
+</code></pre>
+
+
+
