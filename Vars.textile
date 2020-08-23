@@ -1,7 +1,9 @@
 * "PlaceHolderAPI":https://github.com/PlaceholderAPI/PlaceholderAPI/wiki
 
 *MultiOptions*
-all multi options variables use *<>*
+
+all Multi Options variables use  <pre><code> < ></code></pre> To be able to use other variables it is necessary to have placeholderapi in the link above you can find all the extensions it has and how to download them
+
 
 <pre><code> 
  <name> |  player name without prefix or color
