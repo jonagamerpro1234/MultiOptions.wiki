@@ -4,6 +4,7 @@
 [![MultiOptions]][spigot]
 
 * **[Home](https://github.com/jonagamerpro1234/MultiOptions/wiki)**
+* **[Installer](https://github.com/jonagamerpro1234/MultiOptions/wiki/Installer)**
 * **[Vars](https://github.com/jonagamerpro1234/MultiOptions/wiki/Vars)**
 * **Tutorial**
   * [Lang](https://github.com/jonagamerpro1234/MultiOptions/wiki/Custom-Lang)
