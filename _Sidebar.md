@@ -1,4 +1,4 @@
-[MultiOptions]: https://i.imgur.com/wrRHbi1.png
+[MultiOptions]: https://i.imgur.com/BTeQfkn.png
 [spigot]: https://www.spigotmc.org/resources/53655/
 
 [![MultiOptions]][spigot]
